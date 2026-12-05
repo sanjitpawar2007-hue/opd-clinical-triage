@@ -1,0 +1,22 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: hc01_opd_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-hc01_opd}
+      POSTGRES_USER: ${POSTGRES_USER:-hc01_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-hc01_dev_password}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - hc01_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-hc01_user} -d ${POSTGRES_DB:-hc01_opd}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  hc01_postgres_data:
+    driver: local

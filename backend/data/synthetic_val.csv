@@ -1,0 +1,301 @@
+sample_id,age,sex,systolic_bp,diastolic_bp,pulse_rate,temperature_c,spo2,chief_complaint,num_conditions,missing_vital_count,true_triage_level,true_department_code,is_synthetic_dev_only
+SYN-00880,39,Male,127,70,82,36.5,99.7,Heartburn symptoms without vomiting or weight loss,1,0,4,GASTRO,True
+SYN-01429,43,Male,118,72,68,36.4,98.4,Minor paper cut dressing change and tetanus status check,1,0,5,GENMED,True
+SYN-00867,40,Male,140,74,91,36.6,96.9,Severe migraine headache with photophobia and nausea since morning,2,0,3,NEURO,True
+SYN-00074,65,Female,171,86,100,37.0,90.7,Acute onset slurred speech and left hemiparesis,0,0,1,NEURO,True
+SYN-01175,66,Male,124,84,83,37.5,98.6,"Mild sore throat, nasal congestion, and dry cough for 3 days",1,0,4,GENMED,True
+SYN-01082,20,Female,122,72,70,36.7,98.1,Mild shoulder and joint ache without swelling or trauma,2,0,4,ORTHO,True
+SYN-00891,32,Male,125,83,77,37.1,97.7,Mild tension headache relieved partially by acetaminophen,0,0,4,GENMED,True
+SYN-00506,4,Male,101,61,109,38.4,95.0,Pediatric persistent cough and poor oral intake since yesterday,1,0,3,PEDS,True
+SYN-00029,64,Male,87,69,135,37.2,82.4,Severe crushing chest pain radiating to left arm and jaw with diaphoresis,0,0,1,EMERG,True
+SYN-01037,24,Female,116,76,74,37.6,99.0,"Mild sore throat, nasal congestion, and dry cough for 3 days",0,0,4,GENMED,True
+SYN-00921,18,Female,128,68,80,37.2,97.3,Mild intermittent abdominal bloating and constipation for 4 days,0,0,4,GASTRO,True
+SYN-00194,20,Male,95,77,121,38.1,95.1,Sudden severe abdominal pain and fever unable to keep fluids down,1,0,2,GASTRO,True
+SYN-00912,48,Male,127,78,74,37.1,99.0,Mild tension headache relieved partially by acetaminophen,2,0,4,GENMED,True
+SYN-00369,68,Female,143,73,123,38.8,91.9,Saans phool rahi hai aur tez bukhar hai,0,0,2,PULM,True
+SYN-00895,33,Female,133,79,69,36.5,99.7,Mild intermittent abdominal bloating and constipation for 4 days,1,0,4,GASTRO,True
+SYN-01009,25,Male,111,75,71,37.0,97.7,Heartburn symptoms without vomiting or weight loss,1,0,4,GASTRO,True
+SYN-01319,36,Female,111,79,76,36.9,98.6,Contraception counseling follow-up visit,1,0,5,GYN,True
+SYN-01146,26,Female,132,79,89,36.8,97.2,"Localized skin rash on forearm with mild itching, no breathing issues",0,0,4,GENMED,True
+SYN-00657,47,Male,128,79,84,36.9,98.1,"Acute ankle sprain unable to bear weight, localized swelling",2,0,3,ORTHO,True
+SYN-00785,24,Male,111,76,107,39.1,97.0,Tez bukhar aur ulti do din se,2,0,3,GENMED,True
+SYN-00357,30,Female,105,67,115,36.7,96.3,Severe lower abdominal pain and heavy vaginal bleeding in early pregnancy,1,0,2,GYN,True
+SYN-00455,20,Male,116,87,96,37.4,98.9,"Deep forearm cut requiring sutures, bleeding controlled with dressing",0,0,3,ORTHO,True
+SYN-01196,29,Male,122,71,80,36.7,98.9,"Localized skin rash on forearm with mild itching, no breathing issues",0,0,4,GENMED,True
+SYN-01073,30,Male,133,74,81,36.9,99.2,Mild tension headache relieved partially by acetaminophen,0,0,4,GENMED,True
+SYN-00733,45,Male,114,68,107,38.3,97.3,Painful urination with flank discomfort and low-grade fever,0,0,3,GENMED,True
+SYN-00229,54,Female,173,101,121,36.6,95.6,Persistent palpitations with lightheadedness and elevated blood pressure,1,0,2,CARD,True
+SYN-01443,49,Male,113,74,67,36.8,99.5,Follow-up certificate review for resolved viral cold,0,0,5,GENMED,True
+SYN-01417,30,Female,120,67,72,36.7,98.4,Routine prenatal checkup with no pain or bleeding,1,0,5,GYN,True
+SYN-00834,1,Female,106,70,102,38.6,97.7,"Child with high fever 39.0 C, ear pulling, and irritability",1,0,3,PEDS,True
+SYN-01063,42,Female,130,78,74,37.2,99.8,"Localized skin rash on forearm with mild itching, no breathing issues",0,0,4,GENMED,True
+SYN-00076,50,Male,89,66,153,37.2,86.5,"Sudden central chest tightness radiating to jaw and back, sweating heavily",0,0,1,CARD,True
+SYN-00759,37,Female,121,68,105,38.0,96.4,Tez bukhar aur ulti do din se,0,0,3,GENMED,True
+SYN-00150,68,Female,95,55,135,36.5,91.7,Syncope episode with persistent chest pain and palpitations,0,0,1,CARD,True
+SYN-00012,40,Male,78,49,139,37.3,85.5,"Acute throat swelling and stridor after bee sting, difficulty breathing",2,0,1,EMERG,True
+SYN-01040,47,Male,128,72,84,36.5,99.6,Mild intermittent abdominal bloating and constipation for 4 days,0,0,4,GASTRO,True
+SYN-00676,12,Male,106,72,106,38.6,98.9,"Child with high fever 39.0 C, ear pulling, and irritability",0,0,3,PEDS,True
+SYN-00168,72,Male,104,59,141,37.4,85.2,Syncope episode with persistent chest pain and palpitations,1,0,1,CARD,True
+SYN-00714,74,Male,118,72,96,38.4,95.1,Moderate fever 38.9 C for 3 days with body aches and fatigue,2,0,3,GENMED,True
+SYN-00348,28,Female,96,75,124,37.3,97.6,Severe lower abdominal pain and heavy vaginal bleeding in early pregnancy,0,0,2,GYN,True
+SYN-00418,59,Male,122,75,116,39.0,96.3,Severe acute right lower quadrant abdominal pain with persistent vomiting,1,0,2,GASTRO,True
+SYN-00500,11,Female,107,65,113,39.2,98.1,"Child with high fever 39.0 C, ear pulling, and irritability",1,0,3,PEDS,True
+SYN-00258,34,Female,110,57,118,36.7,95.8,Acute pelvic pain with dizziness and tachycardia,0,0,2,GYN,True
+SYN-01470,26,Female,126,69,79,36.5,98.7,Contraception counseling follow-up visit,0,0,5,GYN,True
+SYN-00223,64,Female,204,109,101,37.0,93.9,Persistent palpitations with lightheadedness and elevated blood pressure,1,0,2,CARD,True
+SYN-00336,19,Male,98,71,122,37.8,98.2,Severe acute right lower quadrant abdominal pain with persistent vomiting,1,0,2,GASTRO,True
+SYN-00384,40,Male,111,78,122,38.2,97.6,Hematemesis twice this morning with epigastric tenderness,0,0,2,GASTRO,True
+SYN-01116,64,Male,129,78,78,37.8,97.3,Mild epigastric acidity after meals for 1 week,0,0,4,GENMED,True
+SYN-00877,41,Female,117,68,71,36.5,98.2,Mild intermittent abdominal bloating and constipation for 4 days,0,0,4,GASTRO,True
+SYN-00735,47,Male,116,74,104,39.1,98.5,Tez bukhar aur ulti do din se,0,0,3,GENMED,True
+SYN-01003,48,Male,119,84,84,36.9,97.6,"Mild knee soreness after jogging, able to walk comfortably",0,0,4,ORTHO,True
+SYN-01109,49,Female,131,79,90,37.1,99.9,Mild epigastric acidity after meals for 1 week,2,0,4,GENMED,True
+SYN-00634,9,Female,101,62,122,39.1,95.3,Pediatric persistent cough and poor oral intake since yesterday,0,0,3,PEDS,True
+SYN-01128,38,Male,114,81,81,36.6,99.2,Mild intermittent abdominal bloating and constipation for 4 days,1,0,4,GASTRO,True
+SYN-00285,39,Female,111,65,123,38.7,98.1,Sudden severe abdominal pain and fever unable to keep fluids down,1,0,2,GASTRO,True
+SYN-01271,32,Female,113,67,81,36.6,98.2,Routine prenatal checkup with no pain or bleeding,2,0,5,GYN,True
+SYN-01500,28,Female,119,72,76,37.0,99.3,Contraception counseling follow-up visit,1,0,5,GYN,True
+SYN-00653,38,Female,123,83,103,36.7,96.4,"Deep forearm cut requiring sutures, bleeding controlled with dressing",1,0,3,ORTHO,True
+SYN-00804,36,Female,131,79,83,36.7,98.0,Severe migraine headache with photophobia and nausea since morning,1,0,3,NEURO,True
+SYN-01253,40,Male,116,74,75,37.0,97.9,Heartburn symptoms without vomiting or weight loss,0,0,4,GASTRO,True
+SYN-00160,34,Female,201,105,112,36.7,90.3,Sudden worst headache of life with collapse and vomiting,1,0,1,NEURO,True
+SYN-01078,36,Male,114,73,84,36.8,97.2,Heartburn symptoms without vomiting or weight loss,0,0,4,GASTRO,True
+SYN-00215,72,Female,137,72,128,38.1,92.2,Saans phool rahi hai aur tez bukhar hai,1,0,2,PULM,True
+SYN-00170,35,Female,182,86,109,36.8,90.0,"Witnessed generalized tonic-clonic seizure lasting 6 minutes, postictal",2,0,1,NEURO,True
+SYN-00876,61,Female,120,79,79,37.3,99.8,"Localized skin rash on forearm with mild itching, no breathing issues",2,0,4,GENMED,True
+SYN-00518,63,Male,137,78,104,38.8,95.6,Tez bukhar aur ulti do din se,1,0,3,GENMED,True
+SYN-00120,60,Male,202,107,121,37.3,95.6,"Witnessed generalized tonic-clonic seizure lasting 6 minutes, postictal",1,0,1,NEURO,True
+SYN-00115,71,Male,103,63,151,37.9,89.2,"Patient unresponsive after sudden collapse, shallow gasping breaths",0,0,1,EMERG,True
+SYN-01442,34,Female,114,75,73,36.9,99.1,Routine prenatal checkup with no pain or bleeding,0,0,5,GYN,True
+SYN-00422,48,Female,115,77,117,38.0,97.1,Sudden severe abdominal pain and fever unable to keep fluids down,0,0,2,GASTRO,True
+SYN-01031,55,Female,133,79,70,37.0,99.2,Mild tension headache relieved partially by acetaminophen,1,0,4,GENMED,True
+SYN-00469,45,Male,126,75,92,37.1,96.3,New onset vertigo and episodic dizziness without focal weakness,0,0,3,NEURO,True
+SYN-00754,22,Female,140,86,82,36.8,98.1,"Acute ankle sprain unable to bear weight, localized swelling",0,0,3,ORTHO,True
+SYN-01004,38,Female,132,84,70,37.2,99.2,"Mild sore throat, nasal congestion, and dry cough for 3 days",0,0,4,GENMED,True
+SYN-01228,62,Female,115,68,73,36.7,99.8,Heartburn symptoms without vomiting or weight loss,0,0,4,GASTRO,True
+SYN-00690,26,Male,111,75,104,38.3,95.2,Painful urination with flank discomfort and low-grade fever,1,0,3,GENMED,True
+SYN-01340,29,Female,121,76,75,36.7,98.8,Routine prenatal checkup with no pain or bleeding,0,0,5,GYN,True
+SYN-00370,57,Female,170,119,111,36.7,96.7,"Exertional chest discomfort relieved partially by rest, known CAD",2,0,2,CARD,True
+SYN-00264,39,Female,96,60,104,37.0,96.5,Severe lower abdominal pain and heavy vaginal bleeding in early pregnancy,0,0,2,GYN,True
+SYN-00445,27,Female,107,73,112,37.3,97.6,Severe lower abdominal pain and heavy vaginal bleeding in early pregnancy,0,0,2,GYN,True
+SYN-01315,44,Female,128,76,73,36.5,99.5,Annual physical checkup and routine lab review,0,0,5,GENMED,True
+SYN-00538,18,Female,109,67,106,38.3,98.3,Painful urination with flank discomfort and low-grade fever,0,0,3,GENMED,True
+SYN-00838,44,Male,125,79,95,38.2,95.4,Moderate fever 38.9 C for 3 days with body aches and fatigue,2,0,3,GENMED,True
+SYN-00019,42,Female,168,107,103,37.7,92.2,Sudden worst headache of life with collapse and vomiting,1,0,1,NEURO,True
+SYN-00605,11,Female,112,71,122,39.2,99.0,Pediatric persistent cough and poor oral intake since yesterday,2,0,3,PEDS,True
+SYN-00341,33,Male,102,62,125,39.0,94.3,Hematemesis twice this morning with epigastric tenderness,0,0,2,GASTRO,True
+SYN-00612,41,Female,140,80,79,36.5,97.9,"Deep forearm cut requiring sutures, bleeding controlled with dressing",1,0,3,ORTHO,True
+SYN-00457,8,Male,91,66,105,39.3,97.5,Pediatric persistent cough and poor oral intake since yesterday,2,0,3,PEDS,True
+SYN-00413,22,Female,99,66,102,36.7,97.4,Severe lower abdominal pain and heavy vaginal bleeding in early pregnancy,0,0,2,GYN,True
+SYN-00025,34,Male,208,116,122,36.7,92.4,Acute onset slurred speech and left hemiparesis,1,0,1,NEURO,True
+SYN-00163,68,Female,89,52,127,37.1,90.7,Severe shortness of breath with cyanosis and inability to speak full sentences,0,0,1,EMERG,True
+SYN-00935,57,Female,118,74,82,37.1,98.6,Mild intermittent abdominal bloating and constipation for 4 days,1,0,4,GASTRO,True
+SYN-00751,44,Female,137,74,92,38.3,96.7,Moderate fever 38.9 C for 3 days with body aches and fatigue,0,0,3,GENMED,True
+SYN-00342,38,Female,114,74,105,37.7,96.1,Acute pelvic pain with dizziness and tachycardia,2,0,2,GYN,True
+SYN-01259,54,Male,121,75,87,36.7,98.0,"Mild knee soreness after jogging, able to walk comfortably",1,0,4,ORTHO,True
+SYN-00330,56,Female,102,63,100,38.0,97.9,Hematemesis twice this morning with epigastric tenderness,0,0,2,GASTRO,True
+SYN-00069,66,Male,103,66,116,37.9,87.7,"Sudden facial droop, slurred speech, and right limb weakness starting 20 minutes ago",0,0,1,EMERG,True
+SYN-00908,27,Male,110,82,83,36.8,98.2,Heartburn symptoms without vomiting or weight loss,0,0,4,GASTRO,True
+SYN-00831,10,Female,109,59,129,39.3,95.1,"Child with high fever 39.0 C, ear pulling, and irritability",1,0,3,PEDS,True
+SYN-01300,35,Female,109,70,72,36.7,98.7,Routine prenatal checkup with no pain or bleeding,0,0,5,GYN,True
+SYN-00396,53,Male,104,71,121,38.7,97.0,Sudden severe abdominal pain and fever unable to keep fluids down,0,0,2,GASTRO,True
+SYN-00992,26,Female,127,70,69,36.9,99.4,Mild intermittent abdominal bloating and constipation for 4 days,1,0,4,GASTRO,True
+SYN-00273,70,Male,210,108,126,36.9,94.5,Severe hypertension with headache and blurred vision,0,0,2,CARD,True
+SYN-00047,57,Female,89,65,139,36.6,90.3,Severe chest pain at rest with rapid irregular heartbeat,0,0,1,CARD,True
+SYN-01054,37,Female,132,77,87,36.7,99.8,Mild shoulder and joint ache without swelling or trauma,0,0,4,ORTHO,True
+SYN-01353,45,Male,113,76,80,36.5,99.3,Follow-up certificate review for resolved viral cold,0,0,5,GENMED,True
+SYN-01111,59,Male,120,75,91,37.5,97.9,Mild tension headache relieved partially by acetaminophen,0,0,4,GENMED,True
+SYN-00488,38,Female,122,86,109,39.0,97.0,Tez bukhar aur ulti do din se,0,0,3,GENMED,True
+SYN-00177,79,Female,87,67,134,36.8,88.5,"Sudden central chest tightness radiating to jaw and back, sweating heavily",0,0,1,CARD,True
+SYN-01182,50,Male,115,84,86,37.0,98.1,Chronic lower back stiffness worsening after lifting box,0,0,4,ORTHO,True
+SYN-00517,1,Male,113,59,114,38.0,98.2,"Child with high fever 39.0 C, ear pulling, and irritability",0,0,3,PEDS,True
+SYN-00769,43,Male,119,77,103,36.9,96.6,"Acute ankle sprain unable to bear weight, localized swelling",0,0,3,ORTHO,True
+SYN-01261,38,Female,120,70,75,36.6,98.2,Annual physical checkup and routine lab review,0,0,5,GENMED,True
+SYN-00305,66,Male,168,105,103,37.2,96.5,Severe hypertension with headache and blurred vision,2,0,2,CARD,True
+SYN-01070,50,Male,113,73,76,37.8,98.8,"Localized skin rash on forearm with mild itching, no breathing issues",0,0,4,GENMED,True
+SYN-01252,26,Male,130,77,80,36.9,99.1,Lower back and waist pain after bending or prolonged sitting,0,0,4,ORTHO,True
+SYN-00663,39,Female,123,72,106,38.8,97.5,Moderate fever 38.9 C for 3 days with body aches and fatigue,0,0,3,GENMED,True
+SYN-00741,27,Male,121,80,101,37.2,97.8,"Deep forearm cut requiring sutures, bleeding controlled with dressing",0,0,3,ORTHO,True
+SYN-01279,57,Female,122,78,69,36.6,99.9,Minor paper cut dressing change and tetanus status check,2,0,5,GENMED,True
+SYN-00948,19,Female,119,82,83,36.6,98.5,"Mild knee soreness after jogging, able to walk comfortably",2,0,4,ORTHO,True
+SYN-01121,54,Female,113,77,79,36.7,99.3,Heartburn symptoms without vomiting or weight loss,1,0,4,GASTRO,True
+SYN-00339,53,Female,207,108,102,36.8,95.1,Severe hypertension with headache and blurred vision,0,0,2,CARD,True
+SYN-00497,67,Male,124,79,100,39.2,96.1,Painful urination with flank discomfort and low-grade fever,0,0,3,GENMED,True
+SYN-01180,37,Male,124,78,87,37.7,99.6,"Mild sore throat, nasal congestion, and dry cough for 3 days",0,0,4,GENMED,True
+SYN-00854,61,Male,116,68,102,37.3,96.1,"Acute ankle sprain unable to bear weight, localized swelling",2,0,3,ORTHO,True
+SYN-00704,23,Male,123,76,95,38.2,97.9,Painful urination with flank discomfort and low-grade fever,2,0,3,GENMED,True
+SYN-01401,20,Female,125,74,64,36.6,99.4,Annual physical checkup and routine lab review,0,0,5,GENMED,True
+SYN-00259,21,Female,90,74,129,37.5,95.1,Acute pelvic pain with dizziness and tachycardia,0,0,2,GYN,True
+SYN-00849,12,Female,104,61,118,39.3,97.5,"Child with high fever 39.0 C, ear pulling, and irritability",0,0,3,PEDS,True
+SYN-00995,58,Female,122,80,73,37.1,97.9,Mild intermittent abdominal bloating and constipation for 4 days,2,0,4,GASTRO,True
+SYN-01415,31,Female,107,79,74,36.8,99.8,Routine prenatal checkup with no pain or bleeding,0,0,5,GYN,True
+SYN-00790,26,Male,134,84,90,38.2,96.8,Moderate fever 38.9 C for 3 days with body aches and fatigue,1,0,3,GENMED,True
+SYN-00718,6,Female,100,56,109,38.3,96.2,Pediatric persistent cough and poor oral intake since yesterday,0,0,3,PEDS,True
+SYN-00626,17,Male,123,80,95,38.8,96.0,Moderate fever 38.9 C for 3 days with body aches and fatigue,0,0,3,GENMED,True
+SYN-00739,3,Female,105,70,123,38.5,95.1,"Child with high fever 39.0 C, ear pulling, and irritability",0,0,3,PEDS,True
+SYN-01291,37,Female,109,71,84,36.6,99.9,Routine prenatal checkup with no pain or bleeding,0,0,5,GYN,True
+SYN-01317,35,Female,116,76,64,36.6,99.2,Annual physical checkup and routine lab review,1,0,5,GENMED,True
+SYN-00575,55,Female,140,70,86,36.8,97.5,"Acute ankle sprain unable to bear weight, localized swelling",2,0,3,ORTHO,True
+SYN-00904,30,Female,133,71,89,37.1,99.9,Mild tension headache relieved partially by acetaminophen,0,0,4,GENMED,True
+SYN-01156,20,Female,127,78,74,36.6,97.4,Mild intermittent abdominal bloating and constipation for 4 days,0,0,4,GASTRO,True
+SYN-00070,51,Male,103,71,128,37.3,89.3,Severe chest pain at rest with rapid irregular heartbeat,0,0,1,CARD,True
+SYN-00596,24,Female,115,76,89,37.0,97.9,Severe migraine headache with photophobia and nausea since morning,0,0,3,NEURO,True
+SYN-00513,8,Male,98,69,129,38.1,98.1,Pediatric persistent cough and poor oral intake since yesterday,0,0,3,PEDS,True
+SYN-00959,22,Male,123,79,76,36.7,97.3,Mild intermittent abdominal bloating and constipation for 4 days,0,0,4,GASTRO,True
+SYN-00761,41,Male,114,76,88,38.3,96.1,"Persistent vomiting and dehydration, tolerating small sips",1,0,3,GENMED,True
+SYN-00970,19,Male,122,83,78,37.0,98.1,"Localized skin rash on forearm with mild itching, no breathing issues",0,0,4,GENMED,True
+SYN-01311,61,Male,114,71,64,36.5,99.1,Minor paper cut dressing change and tetanus status check,0,0,5,GENMED,True
+SYN-00499,59,Female,123,80,89,37.3,96.3,"Deep forearm cut requiring sutures, bleeding controlled with dressing",0,0,3,ORTHO,True
+SYN-00397,56,Male,107,69,116,37.8,91.0,Acute asthma exacerbation with wheezing and persistent shortness of breath,1,0,2,PULM,True
+SYN-00117,82,Male,101,59,141,37.4,87.6,Severe chest pain at rest with rapid irregular heartbeat,1,0,1,CARD,True
+SYN-00269,60,Female,100,63,117,38.7,95.0,Hematemesis twice this morning with epigastric tenderness,0,0,2,GASTRO,True
+SYN-01404,35,Female,116,66,79,37.0,98.1,Contraception counseling follow-up visit,0,0,5,GYN,True
+SYN-00484,36,Female,127,68,101,36.7,96.4,"Acute ankle sprain unable to bear weight, localized swelling",0,0,3,ORTHO,True
+SYN-00997,61,Male,125,72,88,37.2,97.0,Mild tension headache relieved partially by acetaminophen,1,0,4,GENMED,True
+SYN-00471,3,Female,106,59,126,38.6,96.5,Pediatric persistent cough and poor oral intake since yesterday,0,0,3,PEDS,True
+SYN-01334,22,Female,119,79,78,37.0,99.8,Minor paper cut dressing change and tetanus status check,2,0,5,GENMED,True
+SYN-01256,39,Male,121,79,73,36.7,97.9,Mild tension headache relieved partially by acetaminophen,2,0,4,GENMED,True
+SYN-01071,43,Female,132,71,69,36.5,98.5,"Localized skin rash on forearm with mild itching, no breathing issues",2,0,4,GENMED,True
+SYN-00233,44,Female,98,72,129,37.2,97.7,Acute pelvic pain with dizziness and tachycardia,2,0,2,GYN,True
+SYN-01010,50,Male,122,84,72,37.2,97.8,Heartburn symptoms without vomiting or weight loss,0,0,4,GASTRO,True
+SYN-00444,26,Female,123,58,124,37.9,94.2,Sudden severe abdominal pain and fever unable to keep fluids down,0,0,2,GASTRO,True
+SYN-00896,42,Male,124,81,66,36.5,99.3,Mild shoulder and joint ache without swelling or trauma,2,0,4,ORTHO,True
+SYN-00654,26,Female,138,76,84,36.9,97.9,"Suspected wrist fracture after fall on outstretched hand, moderate pain",0,0,3,ORTHO,True
+SYN-00042,39,Male,86,52,115,37.6,85.2,"Patient unresponsive after sudden collapse, shallow gasping breaths",1,0,1,EMERG,True
+SYN-00020,41,Male,93,51,121,36.3,87.7,"Patient unresponsive after sudden collapse, shallow gasping breaths",1,0,1,EMERG,True
+SYN-00154,81,Female,92,56,140,37.3,90.2,Syncope episode with persistent chest pain and palpitations,1,0,1,CARD,True
+SYN-00802,29,Male,133,78,85,36.8,98.3,"Acute ankle sprain unable to bear weight, localized swelling",0,0,3,ORTHO,True
+SYN-01345,65,Male,129,73,76,36.6,98.3,Follow-up certificate review for resolved viral cold,2,0,5,GENMED,True
+SYN-01312,34,Male,122,80,64,36.9,99.6,Follow-up certificate review for resolved viral cold,2,0,5,GENMED,True
+SYN-00570,15,Female,120,83,90,37.1,96.5,"Deep forearm cut requiring sutures, bleeding controlled with dressing",1,0,3,ORTHO,True
+SYN-00252,62,Female,111,82,104,37.8,90.9,Acute asthma exacerbation with wheezing and persistent shortness of breath,2,0,2,PULM,True
+SYN-00496,60,Female,118,77,110,38.2,95.1,Tez bukhar aur ulti do din se,1,0,3,GENMED,True
+SYN-00978,24,Female,125,83,82,36.7,99.3,Lower back and waist pain after bending or prolonged sitting,0,0,4,ORTHO,True
+SYN-01238,50,Male,131,70,76,37.1,97.2,Mild intermittent abdominal bloating and constipation for 4 days,0,0,4,GASTRO,True
+SYN-00227,56,Female,116,74,123,39.0,97.4,Hematemesis twice this morning with epigastric tenderness,0,0,2,GASTRO,True
+SYN-00321,29,Female,92,74,128,37.5,98.7,Acute pelvic pain with dizziness and tachycardia,2,0,2,GYN,True
+SYN-00993,52,Female,122,77,78,36.6,98.3,Mild intermittent abdominal bloating and constipation for 4 days,1,0,4,GASTRO,True
+SYN-00697,25,Male,117,88,90,37.2,96.4,"Deep forearm cut requiring sutures, bleeding controlled with dressing",1,0,3,ORTHO,True
+SYN-00023,47,Male,80,65,148,36.5,86.5,Severe chest pain at rest with rapid irregular heartbeat,2,0,1,CARD,True
+SYN-01473,38,Female,126,78,66,36.8,98.4,Follow-up certificate review for resolved viral cold,0,0,5,GENMED,True
+SYN-00560,8,Female,93,58,103,39.0,95.1,"Child with high fever 39.0 C, ear pulling, and irritability",0,0,3,PEDS,True
+SYN-00885,44,Male,127,75,79,36.9,97.5,"Mild sore throat, nasal congestion, and dry cough for 3 days",0,0,4,GENMED,True
+SYN-00126,33,Female,144,109,109,37.5,92.3,"Witnessed generalized tonic-clonic seizure lasting 6 minutes, postictal",0,0,1,NEURO,True
+SYN-01434,26,Female,118,72,81,36.8,99.2,Contraception counseling follow-up visit,0,0,5,GYN,True
+SYN-01272,57,Female,119,73,83,36.8,98.5,Annual physical checkup and routine lab review,0,0,5,GENMED,True
+SYN-00588,46,Female,135,69,95,38.5,98.5,Tez bukhar aur ulti do din se,0,0,3,GENMED,True
+SYN-01336,47,Male,125,77,70,36.9,99.7,Minor paper cut dressing change and tetanus status check,2,0,5,GENMED,True
+SYN-01343,25,Female,108,72,68,36.9,98.8,Contraception counseling follow-up visit,0,0,5,GYN,True
+SYN-00607,1,Male,100,65,120,38.9,96.6,"Child with high fever 39.0 C, ear pulling, and irritability",2,0,3,PEDS,True
+SYN-00519,25,Male,128,73,111,38.9,95.2,"Persistent vomiting and dehydration, tolerating small sips",0,0,3,GENMED,True
+SYN-00358,67,Female,197,104,102,36.8,95.7,"Exertional chest discomfort relieved partially by rest, known CAD",1,0,2,CARD,True
+SYN-00186,58,Male,204,121,137,37.0,96.5,Severe hypertension with headache and blurred vision,1,0,2,CARD,True
+SYN-00656,1,Male,97,57,115,38.5,98.0,"Child with high fever 39.0 C, ear pulling, and irritability",0,0,3,PEDS,True
+SYN-00903,42,Female,127,73,85,36.8,97.5,"Localized skin rash on forearm with mild itching, no breathing issues",0,0,4,GENMED,True
+SYN-01222,42,Female,121,71,75,37.0,100.0,Heartburn symptoms without vomiting or weight loss,0,0,4,GASTRO,True
+SYN-00981,28,Male,131,84,74,37.6,97.6,"Localized skin rash on forearm with mild itching, no breathing issues",2,0,4,GENMED,True
+SYN-00133,57,Female,101,59,135,37.2,85.0,Severe crushing chest pain radiating to left arm and jaw with diaphoresis,1,0,1,EMERG,True
+SYN-01440,26,Male,121,75,82,37.0,99.7,Follow-up certificate review for resolved viral cold,2,0,5,GENMED,True
+SYN-01435,30,Female,124,72,84,36.6,98.6,Contraception counseling follow-up visit,0,0,5,GYN,True
+SYN-00094,81,Male,98,53,113,36.9,84.0,Severe crushing chest pain radiating to left arm and jaw with diaphoresis,0,0,1,EMERG,True
+SYN-01205,24,Male,133,68,76,37.0,98.0,Heartburn symptoms without vomiting or weight loss,0,0,4,GASTRO,True
+SYN-00165,46,Male,159,115,94,37.1,95.6,Acute onset slurred speech and left hemiparesis,1,0,1,NEURO,True
+SYN-00826,11,Female,114,67,110,38.9,96.3,"Child with acute gastroenteritis, 4 episodes of vomiting",0,0,3,PEDS,True
+SYN-00005,58,Male,107,54,134,37.7,87.6,"Seene mein tez dard aur bayein hath mein dard, pasina aa raha hai",0,0,1,EMERG,True
+SYN-01209,55,Female,126,70,86,36.9,97.3,Mild tension headache relieved partially by acetaminophen,0,0,4,GENMED,True
+SYN-00828,40,Female,130,77,106,38.7,95.3,"Persistent vomiting and dehydration, tolerating small sips",0,0,3,GENMED,True
+SYN-00920,22,Male,119,72,75,36.9,98.4,Mild intermittent abdominal bloating and constipation for 4 days,1,0,4,GASTRO,True
+SYN-01427,28,Male,115,77,72,36.5,99.2,Follow-up certificate review for resolved viral cold,0,0,5,GENMED,True
+SYN-00581,28,Male,120,78,87,36.5,98.7,"Deep forearm cut requiring sutures, bleeding controlled with dressing",0,0,3,ORTHO,True
+SYN-00367,41,Female,129,88,119,39.6,90.0,Acute asthma exacerbation with wheezing and persistent shortness of breath,1,0,2,PULM,True
+SYN-00474,24,Female,135,84,95,37.1,96.2,"Suspected wrist fracture after fall on outstretched hand, moderate pain",0,0,3,ORTHO,True
+SYN-00691,6,Male,97,64,128,38.7,98.1,Pediatric persistent cough and poor oral intake since yesterday,0,0,3,PEDS,True
+SYN-01410,39,Female,119,67,72,36.6,99.9,Contraception counseling follow-up visit,1,0,5,GYN,True
+SYN-00174,54,Female,101,49,143,37.0,88.3,Severe crushing chest pain radiating to left arm and jaw with diaphoresis,2,0,1,EMERG,True
+SYN-00279,42,Male,110,90,107,38.2,91.8,Saans phool rahi hai aur tez bukhar hai,2,0,2,PULM,True
+SYN-01352,35,Female,128,73,69,36.7,99.9,"Routine blood pressure medication refill request, feeling well",1,0,5,GENMED,True
+SYN-00265,56,Female,173,96,110,36.8,94.3,Severe hypertension with headache and blurred vision,2,0,2,CARD,True
+SYN-00409,73,Male,187,115,117,37.0,96.2,Severe hypertension with headache and blurred vision,0,0,2,CARD,True
+SYN-01302,51,Female,115,73,81,36.7,98.3,Annual physical checkup and routine lab review,1,0,5,GENMED,True
+SYN-00727,37,Male,114,81,106,39.0,96.6,"Persistent vomiting and dehydration, tolerating small sips",0,0,3,GENMED,True
+SYN-00441,31,Female,99,61,114,36.8,95.0,Acute pelvic pain with dizziness and tachycardia,2,0,2,GYN,True
+SYN-00617,64,Male,115,68,99,39.0,96.1,Painful urination with flank discomfort and low-grade fever,1,0,3,GENMED,True
+SYN-01498,18,Male,122,74,82,36.5,98.4,Follow-up certificate review for resolved viral cold,1,0,5,GENMED,True
+SYN-01016,24,Male,119,77,79,36.8,98.6,Heartburn symptoms without vomiting or weight loss,0,0,4,GASTRO,True
+SYN-00774,55,Female,138,70,93,36.5,96.5,"Suspected wrist fracture after fall on outstretched hand, moderate pain",1,0,3,ORTHO,True
+SYN-00090,79,Female,164,96,115,37.6,91.3,"Witnessed generalized tonic-clonic seizure lasting 6 minutes, postictal",1,0,1,NEURO,True
+SYN-01348,65,Male,126,70,66,36.6,98.7,Minor paper cut dressing change and tetanus status check,0,0,5,GENMED,True
+SYN-00851,48,Male,125,83,101,37.2,97.5,"Acute ankle sprain unable to bear weight, localized swelling",0,0,3,ORTHO,True
+SYN-00218,31,Female,93,74,112,37.6,98.6,Acute pelvic pain with dizziness and tachycardia,0,0,2,GYN,True
+SYN-01090,49,Male,126,81,87,36.7,99.2,Mild shoulder and joint ache without swelling or trauma,0,0,4,ORTHO,True
+SYN-01231,34,Female,123,82,85,37.2,99.8,Heartburn symptoms without vomiting or weight loss,0,0,4,GASTRO,True
+SYN-00373,42,Female,99,65,117,37.2,95.2,Severe lower abdominal pain and heavy vaginal bleeding in early pregnancy,0,0,2,GYN,True
+SYN-00962,47,Male,116,85,75,36.7,99.2,Lower back and waist pain after bending or prolonged sitting,0,0,4,ORTHO,True
+SYN-01458,38,Female,124,67,80,36.7,99.0,Routine prenatal checkup with no pain or bleeding,0,0,5,GYN,True
+SYN-01316,39,Female,115,75,78,36.6,99.6,Routine prenatal checkup with no pain or bleeding,1,0,5,GYN,True
+SYN-01193,68,Male,133,81,86,36.8,97.2,"Localized skin rash on forearm with mild itching, no breathing issues",2,0,4,GENMED,True
+SYN-00039,76,Male,201,117,120,37.6,89.2,Acute onset slurred speech and left hemiparesis,0,0,1,NEURO,True
+SYN-00387,61,Female,104,70,112,37.8,94.3,Hematemesis twice this morning with epigastric tenderness,1,0,2,GASTRO,True
+SYN-00833,46,Male,114,87,102,37.3,98.9,"Suspected wrist fracture after fall on outstretched hand, moderate pain",0,0,3,ORTHO,True
+SYN-01407,49,Female,124,81,66,36.5,99.6,Minor paper cut dressing change and tetanus status check,2,0,5,GENMED,True
+SYN-00936,23,Male,123,75,71,37.2,99.5,Mild intermittent abdominal bloating and constipation for 4 days,0,0,4,GASTRO,True
+SYN-01459,62,Male,115,72,63,36.7,98.5,"Routine blood pressure medication refill request, feeling well",2,0,5,GENMED,True
+SYN-00915,45,Female,128,83,85,36.6,98.7,Heartburn symptoms without vomiting or weight loss,2,0,4,GASTRO,True
+SYN-00685,20,Female,125,80,91,37.0,96.5,Severe migraine headache with photophobia and nausea since morning,1,0,3,NEURO,True
+SYN-00213,56,Female,102,65,126,39.0,95.4,Hematemesis twice this morning with epigastric tenderness,0,0,2,GASTRO,True
+SYN-01103,33,Female,113,68,79,36.9,97.5,"Localized skin rash on forearm with mild itching, no breathing issues",1,0,4,GENMED,True
+SYN-00791,26,Female,123,72,94,36.8,97.7,Severe migraine headache with photophobia and nausea since morning,0,0,3,NEURO,True
+SYN-00913,46,Male,112,82,80,37.1,98.2,"Mild knee soreness after jogging, able to walk comfortably",2,0,4,ORTHO,True
+SYN-01012,25,Female,125,73,86,36.7,98.5,Heartburn symptoms without vomiting or weight loss,1,0,4,GASTRO,True
+SYN-01227,30,Female,124,70,81,37.3,98.1,"Localized skin rash on forearm with mild itching, no breathing issues",0,0,4,GENMED,True
+SYN-00132,47,Female,187,97,94,37.7,89.5,Acute onset slurred speech and left hemiparesis,2,0,1,NEURO,True
+SYN-00693,6,Male,90,64,112,38.6,96.4,"Child with high fever 39.0 C, ear pulling, and irritability",0,0,3,PEDS,True
+SYN-00327,49,Male,123,91,133,37.8,91.1,High fever with productive cough and worsening dyspnea over 2 days,1,0,2,PULM,True
+SYN-00762,38,Male,133,69,88,39.0,97.6,Tez bukhar aur ulti do din se,0,0,3,GENMED,True
+SYN-00091,46,Female,197,103,106,36.9,91.3,"Witnessed generalized tonic-clonic seizure lasting 6 minutes, postictal",0,0,1,NEURO,True
+SYN-00516,59,Male,132,71,96,36.9,97.0,New onset vertigo and episodic dizziness without focal weakness,0,0,3,NEURO,True
+SYN-00843,39,Female,134,78,95,39.1,98.1,Tez bukhar aur ulti do din se,1,0,3,GENMED,True
+SYN-00182,67,Female,106,68,127,38.3,91.5,High fever with productive cough and worsening dyspnea over 2 days,2,0,2,PULM,True
+SYN-00432,48,Female,194,116,123,37.2,94.5,Persistent palpitations with lightheadedness and elevated blood pressure,1,0,2,CARD,True
+SYN-00873,26,Male,113,81,77,36.6,97.2,Chronic lower back stiffness worsening after lifting box,2,0,4,ORTHO,True
+SYN-00051,43,Male,150,87,127,37.3,94.4,"Witnessed generalized tonic-clonic seizure lasting 6 minutes, postictal",0,0,1,NEURO,True
+SYN-00787,36,Male,126,68,92,38.2,96.4,Moderate fever 38.9 C for 3 days with body aches and fatigue,1,0,3,GENMED,True
+SYN-00301,49,Female,117,76,121,37.7,97.1,Sudden severe abdominal pain and fever unable to keep fluids down,1,0,2,GASTRO,True
+SYN-00928,61,Male,113,81,75,37.4,98.6,"Localized skin rash on forearm with mild itching, no breathing issues",2,0,4,GENMED,True
+SYN-00109,55,Female,93,70,124,38.0,87.9,"Patient unresponsive after sudden collapse, shallow gasping breaths",0,0,1,EMERG,True
+SYN-00400,72,Male,184,107,104,36.9,97.6,"Exertional chest discomfort relieved partially by rest, known CAD",0,0,2,CARD,True
+SYN-00490,39,Male,134,78,91,36.5,96.8,Severe migraine headache with photophobia and nausea since morning,1,0,3,NEURO,True
+SYN-01379,53,Female,127,77,74,37.0,99.6,Minor paper cut dressing change and tetanus status check,1,0,5,GENMED,True
+SYN-00522,4,Male,103,61,115,39.1,97.4,"Child with acute gastroenteritis, 4 episodes of vomiting",0,0,3,PEDS,True
+SYN-01464,28,Male,112,82,68,36.9,99.2,Follow-up certificate review for resolved viral cold,0,0,5,GENMED,True
+SYN-01140,45,Male,120,81,87,36.9,98.6,Mild shoulder and joint ache without swelling or trauma,1,0,4,ORTHO,True
+SYN-00365,76,Female,176,122,137,37.1,93.6,Persistent palpitations with lightheadedness and elevated blood pressure,1,0,2,CARD,True
+SYN-00415,37,Female,91,70,109,37.1,98.3,Acute pelvic pain with dizziness and tachycardia,0,0,2,GYN,True
+SYN-01202,30,Male,131,81,69,37.5,97.8,"Mild sore throat, nasal congestion, and dry cough for 3 days",1,0,4,GENMED,True
+SYN-01214,36,Male,121,76,70,36.7,97.4,Mild intermittent abdominal bloating and constipation for 4 days,0,0,4,GASTRO,True
+SYN-01374,63,Female,118,78,81,36.6,99.4,Follow-up certificate review for resolved viral cold,1,0,5,GENMED,True
+SYN-01114,38,Male,113,72,85,37.0,98.5,Chronic lower back stiffness worsening after lifting box,2,0,4,ORTHO,True
+SYN-00686,29,Female,111,85,101,36.8,98.2,"Acute ankle sprain unable to bear weight, localized swelling",0,0,3,ORTHO,True
+SYN-00235,75,Female,134,80,119,39.4,91.0,Acute asthma exacerbation with wheezing and persistent shortness of breath,2,0,2,PULM,True
+SYN-00361,53,Female,98,76,109,38.4,95.3,Severe acute right lower quadrant abdominal pain with persistent vomiting,2,0,2,GASTRO,True
+SYN-00972,18,Female,117,75,87,36.9,99.5,"Mild knee soreness after jogging, able to walk comfortably",0,0,4,ORTHO,True
+SYN-01361,63,Male,121,74,81,36.6,98.9,Follow-up certificate review for resolved viral cold,1,0,5,GENMED,True
+SYN-00037,40,Female,93,49,117,36.8,90.1,"Sudden facial droop, slurred speech, and right limb weakness starting 20 minutes ago",0,0,1,EMERG,True
+SYN-00512,32,Female,129,71,90,38.5,96.4,Painful urination with flank discomfort and low-grade fever,1,0,3,GENMED,True
+SYN-01472,58,Female,118,70,65,36.6,100.0,Annual physical checkup and routine lab review,0,0,5,GENMED,True
+SYN-00954,24,Female,127,76,88,36.7,98.6,Heartburn symptoms without vomiting or weight loss,0,0,4,GASTRO,True
+SYN-01355,35,Female,109,72,80,36.8,99.9,Contraception counseling follow-up visit,2,0,5,GYN,True
+SYN-00636,38,Female,109,75,106,38.7,95.7,Moderate fever 38.9 C for 3 days with body aches and fatigue,0,0,3,GENMED,True
+SYN-00852,55,Male,124,71,75,36.6,97.2,Severe migraine headache with photophobia and nausea since morning,0,0,3,NEURO,True
+SYN-00823,73,Female,127,69,88,39.1,96.1,Tez bukhar aur ulti do din se,0,0,3,GENMED,True
+SYN-00492,37,Female,132,75,102,36.8,96.7,"Acute ankle sprain unable to bear weight, localized swelling",1,0,3,ORTHO,True
+SYN-00314,56,Female,106,66,117,38.6,94.8,Sudden severe abdominal pain and fever unable to keep fluids down,0,0,2,GASTRO,True
+SYN-01190,24,Male,123,76,71,36.9,97.1,Heartburn symptoms without vomiting or weight loss,1,0,4,GASTRO,True
+SYN-00729,27,Male,132,72,99,39.2,96.7,"Persistent vomiting and dehydration, tolerating small sips",0,0,3,GENMED,True
+SYN-01322,54,Female,116,74,69,36.9,98.7,Annual physical checkup and routine lab review,0,0,5,GENMED,True
+SYN-00062,36,Female,149,100,90,37.0,90.5,Acute onset slurred speech and left hemiparesis,0,0,1,NEURO,True
+SYN-00946,28,Male,116,76,85,37.7,99.0,Mild epigastric acidity after meals for 1 week,0,0,4,GENMED,True
+SYN-00192,76,Female,205,103,123,36.9,93.6,"Exertional chest discomfort relieved partially by rest, known CAD",0,0,2,CARD,True
+SYN-00569,22,Male,141,80,90,36.6,99.5,New onset vertigo and episodic dizziness without focal weakness,0,0,3,NEURO,True
+SYN-01408,69,Male,126,74,68,36.6,98.4,"Routine blood pressure medication refill request, feeling well",0,0,5,GENMED,True
+SYN-00658,39,Female,119,83,99,36.7,97.3,"Deep forearm cut requiring sutures, bleeding controlled with dressing",0,0,3,ORTHO,True

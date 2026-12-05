@@ -1,0 +1,12 @@
+{
+  "model_version": "dev-synthetic-logreg-calibrated-v1",
+  "validation_status": "DEV_ONLY_UNVALIDATED",
+  "is_confidence_statistically_calibrated_on_dev": true,
+  "is_clinically_validated": false,
+  "train_samples": 900,
+  "val_samples": 300,
+  "val_triage_accuracy": 0.9967,
+  "val_expected_calibration_error": 0.1285,
+  "val_department_accuracy": 1.0,
+  "trained_at": "2026-12-05T11:32:03.846098+00:00"
+}
